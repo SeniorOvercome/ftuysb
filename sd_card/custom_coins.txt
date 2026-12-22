@@ -1,0 +1,4 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Custom coins for CYD-Crypto-Tracker
+# Format: coin_id,SYMBOL  or  coin_id
+# CoinGecko IDs: https://www.coingecko.com/en/coins/list

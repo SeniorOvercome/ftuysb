@@ -1,0 +1,6 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Page layout for CYD-Crypto-Tracker
+# P<n>: coin, coin, coin, coin   (5 pages, max 4 coins each)
+# CoinGecko id or symbol, case-insensitive. Pages not listed are cleared.
+P1: BTC, AVAX, SUI, ZEC
+P2: ICP, STRK, JUP, ADA
